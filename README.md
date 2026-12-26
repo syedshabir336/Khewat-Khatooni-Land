@@ -47,3 +47,8 @@ Please propose corrections with the exact term and spelling, province/district/t
 ## Specimen documents and worked examples
 
 See **[Specimen Land Records](./specimens.html)** for annotated fictional examples of a Punjab-style Jamabandi entry, Sindh Village Form VII, the Sindh Village Form I / Ghat Wadh survey registers, Village Forms VII-A / VII-B / II, Ruled Cards, mutation tracing, and a conceptual cadastral map. All sample names, dates, areas and survey numbers are fictional and are not official forms.
+
+
+## Land ownership lifecycle
+
+The [land ownership lifecycle guide](ownership-lifecycle.html) explains due diligence, sale and purchase, inheritance, gifts and exchanges, partition, mortgages and redemption, corrections, disputes, verification, and provincial differences. It is educational material; check current local law and certified records before acting.
