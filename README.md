@@ -43,6 +43,10 @@ This is educational material, not legal advice or a title verification service. 
 
 The [land administration and digital records guide](./land-administration-and-digital-records.html) explains the Sindh Board of Revenue, taluka revenue offices, Mukhtiarkars, Tapedars, People’s Service Centres, Sindh Zameen/LARMIS, online record searches, certified extracts, correction requests, complaint escalation, Sub-Registrar functions and the distinction between Sindh and Punjab systems. Online portal results are informational; obtain certified records from the competent office.
 
+## Land fraud, forgery and illegal occupation
+
+The [land fraud, forgery and illegal occupation guide](./land-fraud-forgery-and-illegal-occupation.html) covers impersonation, forged deeds and powers of attorney, fraudulent mutations, double sales, illegal occupation, evidence preservation, civil injunctions and possession remedies, the Illegal Dispossession Act, 2005, relevant Penal Code provisions, and Sindh/Punjab verification routes. Educational material only; criminal and civil remedies are distinct and require fact-specific legal advice.
+
 ## Contributing
 
 Please propose corrections with the exact term and spelling, province/district/tehsil and record form, a government/statutory/court/institutional source, and whether the English equivalent is exact, approximate or only functional. Avoid presenting a province-specific meaning as a nationwide definition.
