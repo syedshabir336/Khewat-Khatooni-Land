@@ -52,3 +52,8 @@ See **[Specimen Land Records](./specimens.html)** for annotated fictional exampl
 ## Land ownership lifecycle
 
 The [land ownership lifecycle guide](ownership-lifecycle.html) explains due diligence, sale and purchase, inheritance, gifts and exchanges, partition, mortgages and redemption, corrections, disputes, verification, and provincial differences. It is educational material; check current local law and certified records before acting.
+
+
+## Reading a Jamabandi or Fard
+
+The [Jamabandi and Fard reading guide](read-jamabandi-fard.html) walks through a fictional Punjab-style entry, ownership shares, khasra references, mutation cross-checks, Fard limitations, Sindh record types and common red flags. All sample data is invented and illustrative only.
