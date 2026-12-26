@@ -34,7 +34,31 @@ main{max-width:100%}
 section{scroll-margin-top:86px}
 h2{margin-top:2em}
 @media(max-width:760px){.topbar-inner{align-items:flex-start;flex-direction:column;gap:8px;padding:10px 18px}.toplinks{justify-content:flex-start;width:100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:3px}.toplinks a{white-space:nowrap;font-size:.84rem}.hero{padding-top:46px;padding-bottom:42px}.hero h1{font-size:clamp(2.2rem,10vw,3.2rem)}}
-</style><style id="site-language-style">#site-language-switch{position:fixed;right:18px;top:14px;z-index:10001;border:1px solid #d6e4da;border-radius:999px;background:#fff;color:#15563b;padding:9px 15px;font:700 14px/1.2 system-ui,sans-serif;box-shadow:0 4px 16px rgba(15,45,30,.15);text-decoration:none}@media(max-width:760px){#site-language-switch{top:10px;right:10px;padding:8px 12px}}</style></head>
+<style id="record-demo-style">
+.record-demo{margin:28px 0;padding:22px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#fbfefb,#f1f7f2);color:var(--ink)}
+.record-demo .demo-kicker{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+.record-demo h2{margin:.35em 0 .25em}.record-demo .demo-intro{max-width:850px;color:var(--muted)}
+.record-demo .record-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;position:relative;margin:24px 0 16px}
+.record-demo .record-flow:before{content:"";position:absolute;top:34px;left:9%;right:9%;height:3px;background:linear-gradient(90deg,#9bbca6,#176b4a,#9bbca6);opacity:.65}
+.record-demo .record-node{position:relative;z-index:1;min-width:0;border:1px solid #cbdcd0;border-radius:13px;background:#fff;padding:13px 9px;text-align:center;cursor:pointer;color:var(--ink);transition:transform .2s,border-color .2s,box-shadow .2s}
+.record-demo .record-node:hover{transform:translateY(-3px);border-color:var(--green)}
+.record-demo .record-node[aria-pressed="true"]{border:2px solid var(--green);box-shadow:0 7px 20px #174d301c;background:#f5fbf6}
+.record-demo .node-icon{display:grid;place-items:center;width:46px;height:46px;margin:0 auto 8px;border-radius:50%;background:#e7f2e9;color:#15563b;font-size:1.15rem;font-weight:900}
+.record-demo .record-node strong{display:block;font-size:1.02rem}.record-demo .record-node small{display:block;color:var(--muted);font-size:.78rem}
+.record-demo .record-detail{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(230px,.9fr);gap:16px;border-radius:14px;background:#fff;border:1px solid var(--line);padding:18px}
+.record-demo .record-detail h3{margin:0 0 6px}.record-demo .record-detail p{margin:0;color:var(--muted)}
+.record-demo .record-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.record-demo .record-fact{padding:10px;border-radius:9px;background:#f4f8f4;border:1px solid #e2ece4}
+.record-demo .record-fact small{display:block;color:var(--muted);font-size:.75rem}.record-demo .record-fact strong{display:block;font-size:.94rem}
+.record-demo .demo-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.record-demo .demo-controls button{border:1px solid var(--green);border-radius:9px;padding:8px 13px;background:#176b4a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.record-demo .demo-controls button.secondary{background:#fff;color:var(--green)}
+.record-demo .demo-note{font-size:.83rem;color:var(--muted);margin:12px 0 0}
+@keyframes recordGlow{0%,100%{box-shadow:0 0 0 0 #176b4a00}50%{box-shadow:0 0 0 7px #176b4a16}}
+.record-demo .record-node.is-active .node-icon{animation:recordGlow 1.8s ease-in-out infinite}
+@media(max-width:680px){.record-demo{padding:15px}.record-demo .record-flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.record-demo .record-flow:before{display:none}.record-demo .record-detail{grid-template-columns:1fr}.record-demo .record-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.record-demo *, .record-demo *:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></style><style id="site-language-style">#site-language-switch{position:fixed;right:18px;top:14px;z-index:10001;border:1px solid #d6e4da;border-radius:999px;background:#fff;color:#15563b;padding:9px 15px;font:700 14px/1.2 system-ui,sans-serif;box-shadow:0 4px 16px rgba(15,45,30,.15);text-decoration:none}@media(max-width:760px){#site-language-switch{top:10px;right:10px;padding:8px 12px}}</style></head>
 <body><a id="site-language-switch" href="index-ur.html" lang="ur" dir="rtl" aria-label="اردو ورژن دیکھیں">اردو میں دیکھیں</a>
 <nav class="topbar" aria-label="Main navigation"><div class="topbar-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">زمین</span><span>Pakistan Land Records</span></a><div class="toplinks"><a href="#start">Overview</a><a href="#core">Key terms</a><a href="#maps">Maps & area</a><a href="land-measurement-and-area-conversion.html">Measurement guide</a><a class="nav-cta" href="land-area-calculator.html">Area calculator</a></div></div></nav>
 <header class="hero"><div class="eyebrow">An open, practical reference · Pakistan</div><h1>Understand the records behind the land.</h1><p>A clear, practical guide to Khewat, Khatooni, Khasra, Jamabandi, mutations and land measurement—bringing traditional revenue terminology into plain English.</p><div class="hero-actions"><a href="#start">Explore the guide</a><a class="secondary" href="land-area-calculator.html">Open area calculator ↗</a></div><p class="hero-note">Educational reference · Regional differences matter · Not legal advice</p></header>
@@ -43,7 +67,22 @@ h2{margin-top:2em}
 <main>
 <section id="start"><h2>Start here</h2><p>Pakistan’s land-revenue vocabulary comes from a long-running system of village-based surveys, settlement records, ownership accounts, cultivation inspections and revenue administration. The vocabulary is shared across much of the country, but spellings, document formats, legal rules and the practical meaning of a field on a form can differ by province, district and historical settlement.</p><div class="callout"><strong>The essential distinction:</strong> a <em>Khasra</em> identifies a field/parcel; a <em>Khewat</em> is an ownership account; a <em>Khatooni</em> is commonly a cultivation/tenant holding account in many traditional descriptions; and <em>Jamabandi</em> is a periodical record containing the relevant rights and holdings. They answer different questions.</div><p>Use the search box to find a term by English or Roman spelling. Urdu spellings are included where useful. “Modern equivalent” means a useful functional comparison—not necessarily a legally identical document or a one-to-one translation.</p>
 <div class="searchrow"><input id="search" type="search" placeholder="Search terms: fard, intiqal, khasra, deh…" aria-label="Search glossary"></div><div class="chips" id="filters"><button class="chip active" data-filter="all">All terms</button><button class="chip" data-filter="account">Accounts & identifiers</button><button class="chip" data-filter="document">Registers & documents</button><button class="chip" data-filter="map">Maps & survey</button><button class="chip" data-filter="process">Transactions & process</button><button class="chip" data-filter="crop">Agriculture</button><button class="chip" data-filter="people">Officials</button><button class="chip" data-filter="land">Land & tenure</button></div></section>
-<section id="how-records-fit"><h2>How the records fit together</h2><p>Think of a revenue estate (often called a <strong>Mauza</strong>; in Sindh, commonly a <strong>Deh</strong>) as the geographic filing unit. Its record system links several different views of the same land:</p>
+<section class="record-demo" id="interactive-record-demo" aria-labelledby="record-demo-title">
+<div class="demo-kicker">Interactive visual guide</div><h2 id="record-demo-title">Explore how the land records connect</h2>
+<p class="demo-intro">Select a record card to see what it tells you and how it relates to the others. The example below is fictional and simplified for learning.</p>
+<div class="record-flow" role="group" aria-label="Select a land record">
+<button class="record-node is-active" type="button" data-record="khewat" aria-pressed="true"><span class="node-icon">ک</span><strong>Khewat</strong><small>Ownership account</small></button>
+<button class="record-node" type="button" data-record="khatooni" aria-pressed="false"><span class="node-icon">ک</span><strong>Khatooni</strong><small>Cultivation account</small></button>
+<button class="record-node" type="button" data-record="khasra" aria-pressed="false"><span class="node-icon">خ</span><strong>Khasra</strong><small>Parcel / field ID</small></button>
+<button class="record-node" type="button" data-record="jamabandi" aria-pressed="false"><span class="node-icon">ج</span><strong>Jamabandi</strong><small>Periodic rights record</small></button>
+</div>
+<div class="record-detail" aria-live="polite" aria-atomic="true">
+<div><h3 id="record-demo-name">Khewat — who is recorded as owner?</h3><p id="record-demo-desc">An ownership account groups the recorded owners and their shares within a revenue estate. It does not, by itself, identify a separate physical plot.</p></div>
+<div class="record-facts"><div class="record-fact"><small>Sample entry</small><strong id="record-demo-sample">Khewat No. 42</strong></div><div class="record-fact"><small>Illustrative detail</small><strong id="record-demo-detail">Two co-owners · ½ share each</strong></div></div>
+</div>
+<div class="demo-controls"><button type="button" id="record-demo-play">▶ Play the walkthrough</button><button type="button" class="secondary" id="record-demo-stop">Stop</button><span id="record-demo-status" class="demo-note" aria-live="polite">Choose any card, or play the short walkthrough.</span></div>
+<p class="demo-note">Real forms, numbering and terminology vary by province and district. Khatooni commonly relates to cultivation or tenancy, while Khewat relates to ownership; neither should be treated as a substitute for checking the original documents and current certified record.</p>
+</section>\n<section id="how-records-fit"><h2>How the records fit together</h2><p>Think of a revenue estate (often called a <strong>Mauza</strong>; in Sindh, commonly a <strong>Deh</strong>) as the geographic filing unit. Its record system links several different views of the same land:</p>
 <div class="tablewrap"><table><thead><tr><th>Question</th><th>Record / term</th><th>What it tells you</th></tr></thead><tbody>
 <tr><td>Where is the land?</td><td>Khasra number + Shajra / cadastral map</td><td>Identifies a surveyed field and its mapped location.</td></tr><tr><td>Who owns it?</td><td>Khewat / ownership account; record of rights</td><td>Owners and recorded shares or interests.</td></tr><tr><td>Who holds or cultivates it?</td><td>Khatooni / tenancy or cultivation account; Girdawari</td><td>Occupancy, tenancy or seasonal cultivation information, depending on record.</td></tr><tr><td>What is the consolidated record?</td><td>Jamabandi / Register Haqdaran-e-Zamin</td><td>Periodical record of rights and holdings.</td></tr><tr><td>What changed?</td><td>Intiqal / mutation register</td><td>Records a reported change in rights, subject to the applicable process.</td></tr><tr><td>What extract can I obtain?</td><td>Fard / certified extract</td><td>A copy or extract of specified entries, issued under the relevant system.</td></tr>
 </tbody></table></div><div class="callout warn">A revenue entry, a registered deed, possession on the ground and a court declaration are not interchangeable. A record extract is important evidence, but it should not be treated as a universal substitute for checking the underlying instrument, mutation history, maps, possession and any litigation.</div></section>
@@ -132,4 +171,22 @@ h2{margin-top:2em}
 const search=document.getElementById('search'), cards=[...document.querySelectorAll('.term')], chips=[...document.querySelectorAll('.chip')];let category='all';
 function filter(){const q=search.value.trim().toLowerCase();cards.forEach(c=>{const okCat=category==='all'||c.dataset.cat===category;const okQ=!q||c.innerText.toLowerCase().includes(q)||c.id.toLowerCase().includes(q);c.classList.toggle('hidden',!(okCat&&okQ));});}
 search.addEventListener('input',filter);chips.forEach(b=>b.addEventListener('click',()=>{category=b.dataset.filter;chips.forEach(x=>x.classList.toggle('active',x===b));filter();}));
+</script><script id="record-demo-script">
+(function(){
+ const root=document.getElementById('interactive-record-demo');if(!root)return;
+ const records={
+ khewat:{title:'Khewat — who is recorded as owner?',desc:'An ownership account groups the recorded owners and their shares within a revenue estate. It does not, by itself, identify a separate physical plot.',sample:'Khewat No. 42',detail:'Two co-owners · ½ share each'},
+ khatooni:{title:'Khatooni — who is recorded as cultivating?',desc:'A cultivation or tenancy account commonly connects a cultivator or tenant with the land being cultivated. The precise meaning depends on the local form and record system.',sample:'Khatooni No. 18',detail:'Cultivator entry · seasonal details'},
+ khasra:{title:'Khasra — which field or parcel?',desc:'A Khasra number identifies a surveyed field or parcel. Use the Shajra or cadastral map to locate it on the ground and verify any subdivisions.',sample:'Khasra No. 117/2',detail:'Illustrative area · 4.00 acres'},
+ jamabandi:{title:'Jamabandi — where are rights brought together?',desc:'The periodic record of rights brings together relevant ownership, shares, holdings and other entries for the estate and period. Check the entry history and supporting documents.',sample:'Jamabandi · 2022–23',detail:'Links account, parcel and rights entries'}
+ };
+ const nodes=[...root.querySelectorAll('[data-record]')],name=root.querySelector('#record-demo-name'),desc=root.querySelector('#record-demo-desc'),sample=root.querySelector('#record-demo-sample'),detail=root.querySelector('#record-demo-detail'),status=root.querySelector('#record-demo-status'),play=root.querySelector('#record-demo-play'),stop=root.querySelector('#record-demo-stop');
+ let timer=null,index=0;
+ function select(key){const d=records[key];if(!d)return;nodes.forEach(n=>{const active=n.dataset.record===key;n.classList.toggle('is-active',active);n.setAttribute('aria-pressed',String(active));});name.textContent=d.title;desc.textContent=d.desc;sample.textContent=d.sample;detail.textContent=d.detail;}
+ function stopTour(){if(timer){clearInterval(timer);timer=null;}status.textContent='Walkthrough stopped. Select a card to explore.';}
+ nodes.forEach((n,i)=>n.addEventListener('click',()=>{stopTour();index=i;select(n.dataset.record);}));
+ play.addEventListener('click',()=>{stopTour();index=0;select(nodes[index].dataset.record);status.textContent='Playing the record relationship walkthrough…';timer=setInterval(()=>{index=(index+1)%nodes.length;select(nodes[index].dataset.record);if(index===nodes.length-1){clearInterval(timer);timer=null;status.textContent='Walkthrough complete. Select any card to review it.';}},2200);});
+ stop.addEventListener('click',stopTour);
+ select('khewat');
+})();
 </script></body></html>
