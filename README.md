@@ -100,3 +100,8 @@ The [land acquisition and compensation guide](land-acquisition-and-compensation.
 ## Land partition, demarcation and boundary disputes
 
 The [land partition and demarcation guide](land-partition-demarcation-and-boundary-disputes.html) explains joint ownership and co-sharer rights, revenue and private partition, demarcation, tatima shajra, boundary and encroachment disputes, evidence preparation, and possible revenue or civil-court routes. It highlights Sindh and Punjab differences. Procedures, jurisdiction and deadlines depend on current provincial law and the facts; educational material only.
+
+
+## Agricultural tenancy, muzaraat and tenant rights
+
+The [agricultural tenancy guide](agricultural-tenancy-muzaraat-and-tenant-rights.html) explains landlord–tenant arrangements, fixed rent and crop-sharing, written agreements, harvest accounting, tenancy evidence, termination and dispute resolution. It distinguishes Sindh's tenancy framework from Punjab's and stresses that statutory scope, forums and procedures must be checked under current provincial law. Educational material only.
