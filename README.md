@@ -1,1 +1,44 @@
-# Khewat-Khatooni-Land
+# Pakistan Land Records — Khewat, Khatooni & Revenue Terminology
+
+A browsable, searchable, GitHub Pages-compatible guide to traditional and modern land-revenue records in Pakistan.
+
+## Browse the documentation
+
+Open **[the documentation site](./index.html)**, or publish it with GitHub Pages:
+
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, select **Deploy from a branch**.
+3. Select branch **main** and folder **/(root)**, then save.
+4. GitHub will display the public Pages URL in the same settings panel after deployment.
+
+The site is a self-contained static HTML page. It requires no build step, package manager, server, database, or external JavaScript dependency. Search and category filters run in the browser.
+
+## Coverage
+
+- Khewat, Khatooni/Khatauni, Khata, Khasra, Mauza/Deh and Hadbast
+- Jamabandi, Record of Rights, Fard, Intiqal, Register Haqdaran-e-Zamin and Fard Badar
+- Shajra, Aks Shajra, Tatimma Shajra, Shajra Nasab, Latha and Khasra Girdawari
+- Mutation, deed registration, partition, demarcation and settlement
+- Rabi/Kharif, Khud Kasht, Banjar, Ghair Mumkin and other agricultural terms
+- Patwari, Kanungo/Girdawar, Tehsildar and related offices
+- Comparisons with modern land registers, cadastral maps and parcel identifiers
+- Regional notes for Punjab, Sindh, Khyber Pakhtunkhwa and Balochistan
+
+## Important scope note
+
+Pakistan does not have one universally interchangeable land-record form or terminology dictionary. Definitions and workflows differ by province, district, settlement history and record format. In particular, the meaning of Khatooni and the structure of ownership/cultivation accounts should be read from the relevant form and local rules. “Modern equivalent” is an explanatory comparison, not a claim of legal identity.
+
+This is educational material, not legal advice or a title verification service. Verify current entries with the competent provincial authority and review the underlying registered instruments, mutation history, maps, possession and any litigation.
+
+## Primary and institutional reading
+
+- [Punjab Board of Revenue — Preparation of Mutation & Record of Rights](https://pra-borpunjab.gov.pk/assets/cm/Preparation%20of%20Mutation%20%26%20Record%20of%20Rights.pdf)
+- [Punjab Land Revenue Rules / Chapter 7 — Record of Rights](https://punjab-zameen.gov.pk/assets/documents/laws/CHAPTER%207%20Final.pdf)
+- [Punjab Land Records Authority — Mutation information](https://www.punjab-zameen.gov.pk/entryMutationsInfo)
+- [NDMA — Training Manual for Land and Property Rights in Pakistan](https://www.ndma.gov.pk/public/storage/publications/July2024/TwkByEeXdr6bUVVLmqEj.pdf)
+- [UN-Habitat Pakistan — A Guide on Land and Property Rights in Pakistan](https://unhabitat.org.pk/wp-content/uploads/2021/07/Land-and-Property-Rights-in-Pakistan-English-ver-second-edition.pdf)
+- [Board of Revenue Sindh — Sindh Zameen](https://www.sindhzameen.gos.pk/)
+
+## Contributing
+
+Please propose corrections with the exact term and spelling, province/district/tehsil and record form, a government/statutory/court/institutional source, and whether the English equivalent is exact, approximate or only functional. Avoid presenting a province-specific meaning as a nationwide definition.
