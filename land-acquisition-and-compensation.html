@@ -4,7 +4,15 @@
 <title>Land Acquisition & Compensation — Pakistan Land Records</title>
 <style>
 :root{--ink:#18251f;--muted:#65746c;--green:#176b4a;--pale:#edf5ef;--line:#dce6df;--paper:#fbfcfa;--gold:#bd8a36}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif}a{color:var(--green)}header{background:#123d2d;color:white;padding:44px max(24px,calc((100vw - 1000px)/2))}header a{color:white}header h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:.3em 0}header p{max-width:760px;color:#dcebe1}.wrap{max-width:1000px;margin:auto;padding:30px 24px}h2{font-size:1.65rem;margin:2em 0 .5em;border-bottom:1px solid var(--line);padding-bottom:8px}h3{font-size:1.15rem;margin:1.4em 0 .3em}.callout{background:var(--pale);border-left:4px solid var(--green);padding:14px 18px;margin:18px 0}.warn{background:#fff7e9;border-color:var(--gold)}table{border-collapse:collapse;width:100%;font-size:.94rem}th,td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}th{background:var(--pale)}.tablewrap{overflow-x:auto}.small{color:var(--muted);font-size:.92rem}.steps{counter-reset:s;list-style:none;padding:0}.steps li{counter-increment:s;padding:10px 12px 10px 48px;position:relative;border-bottom:1px solid var(--line)}.steps li:before{content:counter(s);position:absolute;left:8px;top:10px;background:var(--pale);color:var(--green);font-weight:700;border-radius:50%;width:27px;height:27px;text-align:center;line-height:27px}.footer{border-top:1px solid var(--line);margin-top:50px;padding:20px 0;color:var(--muted);font-size:.9rem}
-</style></head><body>
+</style><style id="site-language-style">
+#site-language-switch{position:fixed;right:18px;top:14px;z-index:10001;border:1px solid #d6e4da;border-radius:999px;background:#fff;color:#15563b;padding:9px 15px;font:700 14px/1.2 system-ui,sans-serif;box-shadow:0 4px 16px rgba(15,45,30,.15);cursor:pointer}
+#site-language-switch:hover{background:#edf5ef}
+.goog-te-banner-frame.skiptranslate,.goog-te-gadget-icon{display:none!important}
+body{top:0!important}
+.goog-te-gadget{font-size:0!important}
+.goog-te-combo{position:fixed!important;left:-10000px!important;top:-10000px!important}
+@media(max-width:760px){#site-language-switch{top:10px;right:10px;padding:8px 12px}}
+</style></head><body><button id="site-language-switch" type="button" aria-label="Switch website language to Urdu">اردو میں دیکھیں</button><div id="google_translate_element" aria-hidden="true"></div>
 <header><div>Pakistan land records · Practical legal-process guide</div><h1>Land acquisition & compensation</h1><p>How compulsory acquisition moves from public notification to objections, valuation, award, possession and a possible court reference—with particular attention to the provincial variations that matter in Pakistan.</p><p><a href="index.html">← Main glossary</a> · <a href="land-disputes-and-legal-remedies.html">Land disputes & remedies</a> · <a href="government-land-grants-leases-and-allotments.html">Government land & leases</a></p></header>
 <main class="wrap">
 <div class="callout warn"><strong>Important:</strong> this is general educational material, not legal advice. Acquisition statutes have provincial amendments, special-project laws and strict procedural deadlines. A notice, award or possession step should be reviewed promptly by a lawyer familiar with the relevant province and acquisition authority. Do not rely on a generic deadline without checking the exact law and notice.</div>
@@ -65,4 +73,26 @@
 <li><a href="https://statutes.pk/land_acquisition/18">Land Acquisition Act, section 18 — reference to court</a> (convenient section text; verify against the official provincial statute).</li></ul>
 <p class="small">Statutory texts and provincial amendments can change. Always check the latest Gazette, consolidated provincial legislation, project-specific statute and current court interpretation. This page is educational only and does not provide legal advice or a valuation.</p>
 <footer class="footer">Open reference project · <a href="index.html">Return to glossary</a> · Last editorial review: December 2026.</footer>
-</main></body></html>
+</main><script>
+(function(){
+  window.googleTranslateElementInit=function(){
+    new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,ur',autoDisplay:false,layout:google.translate.TranslateElement.InlineLayout.SIMPLE},'google_translate_element');
+  };
+  var btn=document.getElementById('site-language-switch');
+  if(!btn)return;
+  btn.addEventListener('click',function(){
+    var combo=document.querySelector('.goog-te-combo');
+    if(!combo){btn.textContent='زبان لوڈ ہو رہی ہے…';return;}
+    var next=combo.value==='ur'?'en':'ur';
+    combo.value=next;
+    combo.dispatchEvent(new Event('change'));
+    btn.textContent=next==='ur'?'View in English':'اردو میں دیکھیں';
+    btn.setAttribute('aria-label',next==='ur'?'Switch website language to English':'Switch website language to Urdu');
+  });
+  var s=document.createElement('script');
+  s.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+  s.async=true;
+  s.onerror=function(){btn.title='Automatic translation service could not be loaded. Check your internet connection.';};
+  document.head.appendChild(s);
+})();
+</script></body></html>
