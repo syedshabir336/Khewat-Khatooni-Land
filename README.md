@@ -67,3 +67,8 @@ The [land maps and parcel identification guide](land-maps-and-parcel-identificat
 ## Land measurement and area conversion
 
 The [land measurement and area conversion guide](land-measurement-and-area-conversion.html) explains acres, kanal, marla, ghunta, square yards and hectares, highlights local and housing-scheme variations, and provides formulas, worked examples and a checklist for reconciling recorded area. Conversions are illustrative; the applicable local record and rules control.
+
+
+## Inheritance and succession in land records
+
+The [inheritance and succession guide](inheritance-and-succession-land-records.html) explains heir identification, Letters of Administration versus Succession Certificates, NADRA's broad process, Punjab and Sindh legal references, inheritance mutation, share verification, partition and common red flags. It is educational material; actual entitlement depends on applicable personal law and the facts.
