@@ -62,3 +62,8 @@ The [Jamabandi and Fard reading guide](read-jamabandi-fard.html) walks through a
 ## Land maps and parcel identification
 
 The [land maps and parcel identification guide](land-maps-and-parcel-identification.html) explains Shajra Kishtwar, Aks Shajra, Tatimma Shajra, Sindh Deh maps, Khasra and Survey Number references, subdivisions, map interpretation, and how to reconcile the map with written records and on-ground boundaries. Its diagram and parcel labels are fictional and illustrative only.
+
+
+## Land measurement and area conversion
+
+The [land measurement and area conversion guide](land-measurement-and-area-conversion.html) explains acres, kanal, marla, ghunta, square yards and hectares, highlights local and housing-scheme variations, and provides formulas, worked examples and a checklist for reconciling recorded area. Conversions are illustrative; the applicable local record and rules control.
