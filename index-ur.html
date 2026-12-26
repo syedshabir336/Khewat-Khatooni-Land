@@ -7,6 +7,31 @@
 <style>
 :root{--ink:#18251f;--muted:#65746c;--green:#176b4a;--pale:#edf5ef;--line:#dce6df;--paper:#fbfcfa}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/2 system-ui,-apple-system,"Noto Nastaliq Urdu","Noto Naskh Arabic",sans-serif}.hero{background:#123d2d;color:#fff;padding:42px max(22px,calc((100vw - 1100px)/2))}.hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.55;margin:10px 0}.hero p{color:#e0eee5;max-width:850px}.wrap{max-width:1100px;margin:auto;padding:28px 22px}nav{background:white;border-bottom:1px solid var(--line);padding:12px max(22px,calc((100vw - 1100px)/2));display:flex;gap:18px;flex-wrap:wrap}a{color:var(--green)}nav a{text-decoration:none;font-weight:700}.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:18px;margin:18px 0}h2{font-size:1.65rem;border-bottom:1px solid var(--line);padding-bottom:8px;margin-top:2em}h3{font-size:1.2rem;margin-bottom:4px}.termgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.term{background:#fff;border:1px solid var(--line);border-radius:10px;padding:15px}.term h3{margin-top:0}.en{direction:ltr;unicode-bidi:isolate;display:inline-block;color:var(--muted);font-size:.9em}.note{background:var(--pale);border-right:4px solid var(--green);padding:14px 17px;margin:18px 0}.warn{background:#fff7e9;border-right-color:#bd8a36}table{border-collapse:collapse;width:100%;background:white}th,td{border:1px solid var(--line);padding:9px;text-align:right;vertical-align:top}th{background:var(--pale)}.tablewrap{overflow-x:auto}.footer{border-top:1px solid var(--line);margin-top:45px;padding:20px;color:var(--muted)}button{font:inherit;border:1px solid var(--line);background:white;padding:8px 14px;border-radius:8px}@media(max-width:650px){body{font-size:16px}.hero{padding-top:28px}}
 </style>
+<style id="record-demo-style">
+.record-demo{margin:28px 0;padding:22px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#fbfefb,#f1f7f2);color:var(--ink)}
+.record-demo .demo-kicker{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+.record-demo h2{margin:.35em 0 .25em}.record-demo .demo-intro{max-width:850px;color:var(--muted)}
+.record-demo .record-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;position:relative;margin:24px 0 16px}
+.record-demo .record-flow:before{content:"";position:absolute;top:34px;left:9%;right:9%;height:3px;background:linear-gradient(90deg,#9bbca6,#176b4a,#9bbca6);opacity:.65}
+.record-demo .record-node{position:relative;z-index:1;min-width:0;border:1px solid #cbdcd0;border-radius:13px;background:#fff;padding:13px 9px;text-align:center;cursor:pointer;color:var(--ink);transition:transform .2s,border-color .2s,box-shadow .2s}
+.record-demo .record-node:hover{transform:translateY(-3px);border-color:var(--green)}
+.record-demo .record-node[aria-pressed="true"]{border:2px solid var(--green);box-shadow:0 7px 20px #174d301c;background:#f5fbf6}
+.record-demo .node-icon{display:grid;place-items:center;width:46px;height:46px;margin:0 auto 8px;border-radius:50%;background:#e7f2e9;color:#15563b;font-size:1.15rem;font-weight:900}
+.record-demo .record-node strong{display:block;font-size:1.02rem}.record-demo .record-node small{display:block;color:var(--muted);font-size:.78rem}
+.record-demo .record-detail{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(230px,.9fr);gap:16px;border-radius:14px;background:#fff;border:1px solid var(--line);padding:18px}
+.record-demo .record-detail h3{margin:0 0 6px}.record-demo .record-detail p{margin:0;color:var(--muted)}
+.record-demo .record-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.record-demo .record-fact{padding:10px;border-radius:9px;background:#f4f8f4;border:1px solid #e2ece4}
+.record-demo .record-fact small{display:block;color:var(--muted);font-size:.75rem}.record-demo .record-fact strong{display:block;font-size:.94rem}
+.record-demo .demo-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.record-demo .demo-controls button{border:1px solid var(--green);border-radius:9px;padding:8px 13px;background:#176b4a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.record-demo .demo-controls button.secondary{background:#fff;color:var(--green)}
+.record-demo .demo-note{font-size:.83rem;color:var(--muted);margin:12px 0 0}
+@keyframes recordGlow{0%,100%{box-shadow:0 0 0 0 #176b4a00}50%{box-shadow:0 0 0 7px #176b4a16}}
+.record-demo .record-node.is-active .node-icon{animation:recordGlow 1.8s ease-in-out infinite}
+@media(max-width:680px){.record-demo{padding:15px}.record-demo .record-flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.record-demo .record-flow:before{display:none}.record-demo .record-detail{grid-template-columns:1fr}.record-demo .record-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.record-demo *, .record-demo *:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
 <nav aria-label="بنیادی روابط"><a href="index-ur.html">اردو ہوم</a><a href="index.html">English</a><a href="land-area-calculator-ur.html">رقبہ کیلکولیٹر</a><a href="specimens.html">نمونہ دستاویزات (English)</a><a href="land-measurement-and-area-conversion-ur.html">زمین کی پیمائش (اردو)</a><a href="read-jamabandi-fard-ur.html">جمعبندی / فرد (اردو)</a><a href="land-maps-and-parcel-identification-ur.html">نقشے اور قطعے (اردو)</a></nav>
@@ -58,9 +83,9 @@
  const root=document.getElementById('interactive-record-demo');if(!root)return;
  const records={
  khewat:{title:'Khewat — ریکارڈ میں مالک کون ہے؟',desc:'کھیوٹ ریونیو اسٹیٹ میں درج مالکان اور ان کے حصوں کو ایک ملکیتی کھاتے میں دکھاتا ہے۔ یہ بذاتِ خود کسی مخصوص زمینی قطعے کی الگ حدبندی نہیں کرتا۔',sample:'کھیوٹ نمبر 42',detail:'دو شریک مالک · ہر ایک کا ½ حصہ'},
- khatooni:{title:'Khatooni — who is recorded as cultivating?',desc:'کاشت یا مزارعت کا کھاتہ عموماً کاشتکار یا مزارع کو زیرِ کاشت زمین سے جوڑتا ہے۔ اس کا درست مطلب مقامی فارم اور ریکارڈ کے نظام سے طے ہوتا ہے۔',sample:'کھتونی نمبر 18',detail:'کاشتکار کا اندراج · موسمی تفصیل'},
- khasra:{title:'Khasra — which field or parcel?',desc:'خسرہ نمبر سروے شدہ کھیت یا قطعے کی شناخت کرتا ہے۔ زمین پر مقام معلوم کرنے اور ذیلی تقسیم کی تصدیق کے لیے شجرہ یا کیڈسٹرل نقشہ دیکھیں۔',sample:'خسرہ نمبر 117/2',detail:'مثالی رقبہ · 4.00 ایکڑ'},
- jamabandi:{title:'Jamabandi — where are rights brought together?',desc:'جمع بندی مقررہ مدت کے لیے متعلقہ ملکیت، حصص، کھاتوں اور دیگر اندراجات کو یکجا کرتی ہے۔ اندراجات کی تاریخ اور معاون دستاویزات بھی دیکھیں۔',sample:'جمع بندی · 2022–23',detail:'کھاتے، قطعے اور حقوق کے اندراجات کو جوڑتی ہے'}
+ khatooni:{title:'کھتونی — کاشتکار کون درج ہے؟',desc:'کاشت یا مزارعت کا کھاتہ عموماً کاشتکار یا مزارع کو زیرِ کاشت زمین سے جوڑتا ہے۔ اس کا درست مطلب مقامی فارم اور ریکارڈ کے نظام سے طے ہوتا ہے۔',sample:'کھتونی نمبر 18',detail:'کاشتکار کا اندراج · موسمی تفصیل'},
+ khasra:{title:'خسرہ — کون سا کھیت یا قطعہ؟',desc:'خسرہ نمبر سروے شدہ کھیت یا قطعے کی شناخت کرتا ہے۔ زمین پر مقام معلوم کرنے اور ذیلی تقسیم کی تصدیق کے لیے شجرہ یا کیڈسٹرل نقشہ دیکھیں۔',sample:'خسرہ نمبر 117/2',detail:'مثالی رقبہ · 4.00 ایکڑ'},
+ jamabandi:{title:'جمع بندی — حقوق کہاں یکجا ہوتے ہیں؟',desc:'جمع بندی مقررہ مدت کے لیے متعلقہ ملکیت، حصص، کھاتوں اور دیگر اندراجات کو یکجا کرتی ہے۔ اندراجات کی تاریخ اور معاون دستاویزات بھی دیکھیں۔',sample:'جمع بندی · 2022–23',detail:'کھاتے، قطعے اور حقوق کے اندراجات کو جوڑتی ہے'}
  };
  const nodes=[...root.querySelectorAll('[data-record]')],name=root.querySelector('#record-demo-name'),desc=root.querySelector('#record-demo-desc'),sample=root.querySelector('#record-demo-sample'),detail=root.querySelector('#record-demo-detail'),status=root.querySelector('#record-demo-status'),play=root.querySelector('#record-demo-play'),stop=root.querySelector('#record-demo-stop');
  let timer=null,index=0;
