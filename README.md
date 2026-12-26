@@ -77,3 +77,8 @@ The [inheritance and succession guide](inheritance-and-succession-land-records.h
 ## Land disputes and legal remedies
 
 The [land disputes and legal remedies guide](land-disputes-and-legal-remedies.html) explains incorrect mutations, title and deed disputes, fraud, unlawful occupation, demarcation, partition, revenue appeals and civil remedies. It highlights provincial differences and the need to verify current limitation periods. Educational material only; obtain local legal advice for a live dispute.
+
+
+## Government land, grants, allotments and leases
+
+The [government land guide](government-land-grants-leases-and-allotments.html) explains state land categories, allotment letters, grants, leasehold versus freehold rights, use and transfer conditions, cancellation/resumption risks, Sindh-specific checks, and due diligence before purchase. It is educational material; the actual grant, scheme rules and current provincial law control.
