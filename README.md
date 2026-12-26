@@ -82,3 +82,8 @@ The [land disputes and legal remedies guide](land-disputes-and-legal-remedies.ht
 ## Government land, grants, allotments and leases
 
 The [government land guide](government-land-grants-leases-and-allotments.html) explains state land categories, allotment letters, grants, leasehold versus freehold rights, use and transfer conditions, cancellation/resumption risks, Sindh-specific checks, and due diligence before purchase. It is educational material; the actual grant, scheme rules and current provincial law control.
+
+
+## Land acquisition and compensation
+
+The [land acquisition and compensation guide](land-acquisition-and-compensation.html) explains compulsory acquisition notices, objections, statutory stages, valuation evidence, compensation awards, partial acquisition, apportionment, payment, possession and court references. It highlights the Land Acquisition Act, 1894 and important Sindh amendments. Deadlines and legal requirements must be checked against the current provincial law and project-specific statute; educational material only.
