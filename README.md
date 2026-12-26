@@ -95,3 +95,8 @@ The [government land guide](government-land-grants-leases-and-allotments.html) e
 ## Land acquisition and compensation
 
 The [land acquisition and compensation guide](land-acquisition-and-compensation.html) explains compulsory acquisition notices, objections, statutory stages, valuation evidence, compensation awards, partial acquisition, apportionment, payment, possession and court references. It highlights the Land Acquisition Act, 1894 and important Sindh amendments. Deadlines and legal requirements must be checked against the current provincial law and project-specific statute; educational material only.
+
+
+## Land partition, demarcation and boundary disputes
+
+The [land partition and demarcation guide](land-partition-demarcation-and-boundary-disputes.html) explains joint ownership and co-sharer rights, revenue and private partition, demarcation, tatima shajra, boundary and encroachment disputes, evidence preparation, and possible revenue or civil-court routes. It highlights Sindh and Punjab differences. Procedures, jurisdiction and deadlines depend on current provincial law and the facts; educational material only.
