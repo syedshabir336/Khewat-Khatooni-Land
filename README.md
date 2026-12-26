@@ -72,3 +72,8 @@ The [land measurement and area conversion guide](land-measurement-and-area-conve
 ## Inheritance and succession in land records
 
 The [inheritance and succession guide](inheritance-and-succession-land-records.html) explains heir identification, Letters of Administration versus Succession Certificates, NADRA's broad process, Punjab and Sindh legal references, inheritance mutation, share verification, partition and common red flags. It is educational material; actual entitlement depends on applicable personal law and the facts.
+
+
+## Land disputes and legal remedies
+
+The [land disputes and legal remedies guide](land-disputes-and-legal-remedies.html) explains incorrect mutations, title and deed disputes, fraud, unlawful occupation, demarcation, partition, revenue appeals and civil remedies. It highlights provincial differences and the need to verify current limitation periods. Educational material only; obtain local legal advice for a live dispute.
