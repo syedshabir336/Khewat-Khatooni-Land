@@ -57,3 +57,8 @@ The [land ownership lifecycle guide](ownership-lifecycle.html) explains due dili
 ## Reading a Jamabandi or Fard
 
 The [Jamabandi and Fard reading guide](read-jamabandi-fard.html) walks through a fictional Punjab-style entry, ownership shares, khasra references, mutation cross-checks, Fard limitations, Sindh record types and common red flags. All sample data is invented and illustrative only.
+
+
+## Land maps and parcel identification
+
+The [land maps and parcel identification guide](land-maps-and-parcel-identification.html) explains Shajra Kishtwar, Aks Shajra, Tatimma Shajra, Sindh Deh maps, Khasra and Survey Number references, subdivisions, map interpretation, and how to reconcile the map with written records and on-ground boundaries. Its diagram and parcel labels are fictional and illustrative only.
