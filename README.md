@@ -39,6 +39,10 @@ This is educational material, not legal advice or a title verification service. 
 - [UN-Habitat Pakistan — A Guide on Land and Property Rights in Pakistan](https://unhabitat.org.pk/wp-content/uploads/2021/07/Land-and-Property-Rights-in-Pakistan-English-ver-second-edition.pdf)
 - [Board of Revenue Sindh — Sindh Zameen](https://www.sindhzameen.gos.pk/)
 
+## Land administration offices and digital land records
+
+The [land administration and digital records guide](./land-administration-and-digital-records.html) explains the Sindh Board of Revenue, taluka revenue offices, Mukhtiarkars, Tapedars, People’s Service Centres, Sindh Zameen/LARMIS, online record searches, certified extracts, correction requests, complaint escalation, Sub-Registrar functions and the distinction between Sindh and Punjab systems. Online portal results are informational; obtain certified records from the competent office.
+
 ## Contributing
 
 Please propose corrections with the exact term and spelling, province/district/tehsil and record form, a government/statutory/court/institutional source, and whether the English equivalent is exact, approximate or only functional. Avoid presenting a province-specific meaning as a nationwide definition.
